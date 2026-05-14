@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1777608248991,
+      "username": "testuser",
+      "password": "$2b$10$jP3Cq7Chb20FoeQ.1DJHeOBWW7gFFizpXMTNWTX9xcROCqYRFm4me"
+    },
+    {
+      "id": 1777639944726,
+      "username": "varsha",
+      "password": "$2b$10$tzDbrUr5ZBsdegyeK2jyg.TnrEQelnYTHb919ciU0wqnjzKW52msW"
+    },
+    {
+      "id": 1777639972407,
+      "username": "varshapatel",
+      "password": "$2b$10$S8LehSJB2SGuYydOJ4rvkupuBG89NMftCp4jKIq0.HHCpS5xKtwWu"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1777640025255,
+      "userId": 1777639972407,
+      "title": "project",
+      "description": "in this i am using many languages",
+      "status": "pending",
+      "createdAt": "2026-05-01T12:53:45.255Z"
+    }
+  ]
+}
